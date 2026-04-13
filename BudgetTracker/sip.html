@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SIP Calculator</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>SIP Calculator</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="budget.html">Budget</a></li>
+        <li><a href="emi.html">EMI Calculator</a></li>
+        <li><a href="sip.html">SIP Calculator</a></li>
+        <li><a href="investment.html">Investment Analysis</a></li>
+        <li><a href="expense.html">Expense Tracker</a></li>
+        <li><a href="financial.html">Financial Planning</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="sip-calculator">
+    <h2>Calculate Your SIP Returns</h2>
+    <form id="sipForm">
+      <input type="number" id="monthlyInvestment" placeholder="Monthly Investment (₹)" required />
+      <input type="number" id="annualRate" placeholder="Annual Interest Rate (%)" required />
+      <input type="number" id="investmentDuration" placeholder="Duration (Years)" required />
+      <button type="submit">Calculate Returns</button>
+    </form>
+    <p>Expected Returns: ₹<span id="sipResult">0</span></p>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/sip.js"></script>
+</body>
+</html>

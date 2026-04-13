@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Financial Planning</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Financial Planning</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="budget.html">Budget</a></li>
+        <li><a href="emi.html">EMI Calculator</a></li>
+        <li><a href="sip.html">SIP Calculator</a></li>
+        <li><a href="investment.html">Investment Analysis</a></li>
+        <li><a href="expense.html">Expense Tracker</a></li>
+        <li><a href="financial.html">Financial Planning</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="financial-planning">
+    <h2>Financial Summary</h2>
+    <div class="summary-box">
+      <p>Total Income: ₹<span id="summaryIncome">0</span></p>
+      <p>Total Expenses: ₹<span id="summaryExpenses">0</span></p>
+      <p>Current Balance: ₹<span id="summaryBalance">0</span></p>
+    </div>
+
+    <h2>Investment Suggestions</h2>
+    <div class="suggestions-box">
+      <p id="suggestionText">Loading suggestions...</p>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/financial.js"></script>
+</body>
+</html>

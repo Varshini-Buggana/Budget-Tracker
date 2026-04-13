@@ -1,0 +1,67 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Budget Tracker</h1>
+        <button id="darkToggle">🌙 Dark Mode</button>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="budget.html">Budget</a></li>
+                <li><a href="emi.html">EMI Calculator</a></li>
+                <li><a href="sip.html">SIP Calculator</a></li>
+                <li><a href="investment.html">Investment Analysis</a></li>
+                <li><a href="expense.html">Expense Tracker</a></li>
+                <li><a href="financial.html">Financial Planning</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="budget-form">
+        <h2>Add Income/Expense</h2>
+        <form id="budgetForm">
+            <input type="text" id="description" placeholder="Description" required>
+            <input type="number" id="amount" placeholder="Amount" required>
+            <select id="type" required>
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <button type="submit">Add</button>
+        </form>
+    </section>
+
+    <section class="budget-summary">
+        <h2>Budget Summary</h2>
+        <p>Total Income: ₹<span id="totalIncome">0</span></p>
+        <p>Total Expenses: ₹<span id="totalExpenses">0</span></p>
+        <p>Balance: ₹<span id="balance">0</span></p>
+    </section>
+
+    <section class="budget-list">
+        <h2>Transactions</h2>
+        <ul id="transactionList"></ul>
+    </section>
+    <section class="chart-section">
+        <h2>Spending Breakdown</h2>
+        <canvas id="budgetChart" width="300" height="300"></canvas>
+    </section>
+
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/budget.js"></script>
+    <script src="assets/js/storage.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+
+</html>
